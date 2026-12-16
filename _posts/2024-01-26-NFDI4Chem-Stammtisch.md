@@ -1,8 +1,6 @@
 ---
 author: Alex Henderson
-date: 2024-01-21 12:21:00+00:00
 layout: post
-link: http://fairspectra.net/posts/2024-01-26-NFDI4Chem-Stammtisch/
 title: NFDI4Chem Stammtisch
 tags: [NFDI4Chem, webinars]
 categories:

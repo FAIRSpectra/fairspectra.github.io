@@ -272,7 +272,8 @@ timezone: "Europe/London"
 markdown: kramdown
 highlighter: rouge
 #permalink: /:year-:month-:day-:title/
-permalink: /:year-:month-:day_:title/
+#permalink: /:year-:month-:day_:title/
+permalink: /news/:year/:month/:title
 paginate: 5
 
 kramdown:

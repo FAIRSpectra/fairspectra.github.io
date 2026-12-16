@@ -1,8 +1,6 @@
 ---
 author: Alex Henderson
-date: 2025-06-05 12:00:00+00:00
 layout: post
-link: http://fairspectra.net/posts/2025-06-08-NA-SIMS-Workshop-2025/
 title: FAIRSpectra at the North American SIMS Workshop
 tags: [SIMS, conferences]
 categories:

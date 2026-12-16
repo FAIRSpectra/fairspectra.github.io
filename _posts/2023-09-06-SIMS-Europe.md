@@ -1,8 +1,6 @@
 ---
 author: Alex Henderson
-date: 2023-09-06 12:00:00+00:00
 layout: post
-link: http://fairspectra.net/posts/2023-09-06-SIMS-Europe/
 title: SIMS Europe Conference 2023
 tags: [SIMS, conferences, exhibitions]
 categories:

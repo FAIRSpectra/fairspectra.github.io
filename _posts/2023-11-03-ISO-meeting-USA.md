@@ -1,9 +1,7 @@
 ---
 author: Alex Henderson
-date: 2023-11-03 17:00:00+00:00
 layout: post
-link: http://fairspectra.net/posts/2023-09-06-SIMS-Europe/
-title: ISO Meeting USA
+title: ISO TC201 Meeting USA
 tags: [ISO, standards]
 categories:
   - standards
