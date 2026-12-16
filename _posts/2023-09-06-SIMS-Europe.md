@@ -1,7 +1,7 @@
 ---
 author: Alex Henderson
 layout: post
-title: SIMS Europe Conference 2023
+title: SIMS Europe 2023
 tags: [SIMS, conferences, exhibitions]
 categories:
     - conferences
