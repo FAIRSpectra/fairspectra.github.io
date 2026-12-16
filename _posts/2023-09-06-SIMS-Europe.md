@@ -5,7 +5,7 @@ layout: post
 link: http://fairspectra.net/posts/2023-09-06-SIMS-Europe/
 slug: 2023-09-06-SIMS-Europe
 title: SIMS Europe Conference
-tags: [exhibitions, conferences]
+tags: [exhibitions, conferences, SIMS]
 categories:
     - conferences
 ---
