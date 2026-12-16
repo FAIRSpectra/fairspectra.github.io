@@ -271,7 +271,8 @@ date_format: "%Y-%m-%d"
 timezone: "Europe/London"
 markdown: kramdown
 highlighter: rouge
-permalink: /:year-:month-:day-:title/
+#permalink: /:year-:month-:day-:title/
+permalink: /:year-:month-:day_:title/
 paginate: 5
 
 kramdown:
